@@ -1,0 +1,66 @@
+{
+  "program_name": "categorize_number",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        0
+      ],
+      "expected_output": "Q"
+    },
+    {
+      "inputs": [
+        2
+      ],
+      "expected_output": "R1"
+    },
+    {
+      "inputs": [
+        39
+      ],
+      "expected_output": "R2"
+    },
+    {
+      "inputs": [
+        928
+      ],
+      "expected_output": "R3"
+    },
+    {
+      "inputs": [
+        -8
+      ],
+      "expected_output": "S1"
+    },
+    {
+      "inputs": [
+        -62
+      ],
+      "expected_output": "S2"
+    },
+    {
+      "inputs": [
+        -611
+      ],
+      "expected_output": "S3"
+    },
+    {
+      "inputs": [
+        0
+      ],
+      "expected_output": "Q"
+    },
+    {
+      "inputs": [
+        1
+      ],
+      "expected_output": "R1"
+    },
+    {
+      "inputs": [
+        74
+      ],
+      "expected_output": "R2"
+    }
+  ]
+}

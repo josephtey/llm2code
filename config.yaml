@@ -1,0 +1,60 @@
+# GRPO Training Configuration for lm2code
+
+# Model Configuration
+model:
+  name: "Qwen/Kimi-K2-Instruct-8B"
+  torch_dtype: "bfloat16"  # or "float32" for CPU
+  device_map: "auto"
+
+# Training Hyperparameters
+training:
+  num_train_epochs: 10
+  max_steps: -1  # -1 means train for num_train_epochs
+  learning_rate: 1.0e-6
+  batch_size: 4
+  mini_batch_size: 1
+  gradient_accumulation_steps: 4
+  warmup_steps: 10
+  weight_decay: 0.01
+  max_grad_norm: 1.0
+
+# GRPO Specific
+grpo:
+  num_generations: 4  # Number of samples per prompt
+  max_new_tokens: 512
+  temperature: 0.7
+  top_p: 0.9
+
+# Reward Configuration
+reward:
+  scale: 1.0
+  baseline: 0.0
+  num_eval_cases: 100
+
+# Logging and Checkpointing
+logging:
+  logging_steps: 1
+  save_steps: 100
+  output_dir: "./grpo_checkpoints"
+  save_total_limit: 3
+
+# Programs
+programs:
+  level1:
+    - add
+    - subtract
+    - divide
+    - multiply
+
+  level2:
+    - greater_than
+    - less_than
+    - spam_classifier
+    - max
+    - min
+
+# Evaluation
+evaluation:
+  eval_before_training: true
+  eval_after_training: true
+  num_eval_samples: 10

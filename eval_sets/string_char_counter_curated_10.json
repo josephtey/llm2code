@@ -1,0 +1,76 @@
+{
+  "program_name": "string_char_counter",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        "acbf",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "dbxcd",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "fheydaedeccy",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "czfzeczzadbd",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "xxxxxxxxxxxxxbxx",
+        "x"
+      ],
+      "expected_output": "K4"
+    },
+    {
+      "inputs": [
+        "adabeabfebegagfcbh",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "bgxhgddbha",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "ffyycee",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "hzzzzzf",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "xbxddxxxxxxxxx",
+        "x"
+      ],
+      "expected_output": "K4"
+    }
+  ]
+}

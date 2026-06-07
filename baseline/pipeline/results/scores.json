@@ -1,0 +1,13 @@
+{
+  "add": {
+    "program": "add",
+    "level": 1,
+    "pass_rate": 1.0,
+    "passed": 99,
+    "total": 99,
+    "rounds_used": 2,
+    "total_queries": 16,
+    "stop_reason": "submitted",
+    "final_candidate": "def solution(a, b):\n    return a + b"
+  }
+}

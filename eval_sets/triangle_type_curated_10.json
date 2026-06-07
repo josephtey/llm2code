@@ -1,0 +1,86 @@
+{
+  "program_name": "triangle_type",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        82,
+        82,
+        82
+      ],
+      "expected_output": "type_a"
+    },
+    {
+      "inputs": [
+        17,
+        16,
+        16
+      ],
+      "expected_output": "type_b"
+    },
+    {
+      "inputs": [
+        8,
+        14,
+        12
+      ],
+      "expected_output": "type_c"
+    },
+    {
+      "inputs": [
+        9,
+        1,
+        20
+      ],
+      "expected_output": "type_d"
+    },
+    {
+      "inputs": [
+        15,
+        15,
+        15
+      ],
+      "expected_output": "type_a"
+    },
+    {
+      "inputs": [
+        3,
+        3,
+        5
+      ],
+      "expected_output": "type_b"
+    },
+    {
+      "inputs": [
+        9,
+        11,
+        5
+      ],
+      "expected_output": "type_c"
+    },
+    {
+      "inputs": [
+        2,
+        9,
+        15
+      ],
+      "expected_output": "type_d"
+    },
+    {
+      "inputs": [
+        4,
+        4,
+        4
+      ],
+      "expected_output": "type_a"
+    },
+    {
+      "inputs": [
+        84,
+        47,
+        47
+      ],
+      "expected_output": "type_b"
+    }
+  ]
+}

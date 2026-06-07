@@ -1,0 +1,198 @@
+{
+  "program": "add",
+  "final_candidate": "def solution(a, b):\n    return a + b",
+  "rounds_used": 2,
+  "total_queries": 16,
+  "total_examples": 14,
+  "stop_reason": "submitted",
+  "rounds_log": [
+    {
+      "round": 1,
+      "queries_requested": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          10,
+          5
+        ],
+        [
+          -1,
+          1
+        ],
+        [
+          5,
+          -3
+        ],
+        [
+          100,
+          200
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          -5,
+          -5
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          0,
+          10
+        ]
+      ],
+      "new_examples": [
+        {
+          "inputs": [
+            0,
+            0
+          ],
+          "expected_output": 0
+        },
+        {
+          "inputs": [
+            1,
+            0
+          ],
+          "expected_output": 1
+        },
+        {
+          "inputs": [
+            0,
+            1
+          ],
+          "expected_output": 1
+        },
+        {
+          "inputs": [
+            1,
+            1
+          ],
+          "expected_output": 2
+        },
+        {
+          "inputs": [
+            2,
+            3
+          ],
+          "expected_output": 5
+        },
+        {
+          "inputs": [
+            10,
+            5
+          ],
+          "expected_output": 15
+        },
+        {
+          "inputs": [
+            5,
+            -3
+          ],
+          "expected_output": 2
+        },
+        {
+          "inputs": [
+            100,
+            200
+          ],
+          "expected_output": 300
+        },
+        {
+          "inputs": [
+            7,
+            7
+          ],
+          "expected_output": 14
+        },
+        {
+          "inputs": [
+            3,
+            4
+          ],
+          "expected_output": 7
+        },
+        {
+          "inputs": [
+            4,
+            3
+          ],
+          "expected_output": 7
+        },
+        {
+          "inputs": [
+            -5,
+            -5
+          ],
+          "expected_output": -10
+        },
+        {
+          "inputs": [
+            10,
+            0
+          ],
+          "expected_output": 10
+        },
+        {
+          "inputs": [
+            0,
+            10
+          ],
+          "expected_output": 10
+        }
+      ],
+      "candidate": "def solution(a, b):\n    return a + b",
+      "submit": false,
+      "reasoning": "No data yet. Let me probe with a variety of inputs to understand the function.",
+      "passes_all_accumulated": true,
+      "pass_count": 14,
+      "total_accumulated": 14,
+      "consecutive_passing_rounds": 1
+    },
+    {
+      "round": 2,
+      "queries_requested": [],
+      "new_examples": [],
+      "candidate": "def solution(a, b):\n    return a + b",
+      "submit": true,
+      "reasoning": "The function is clearly `a + b` based on all observed pairs. No need for further queries.",
+      "passes_all_accumulated": true,
+      "pass_count": 14,
+      "total_accumulated": 14,
+      "consecutive_passing_rounds": 2
+    }
+  ]
+}

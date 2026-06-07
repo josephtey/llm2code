@@ -1,0 +1,652 @@
+{
+  "program_name": "divide",
+  "program_description": "Divide two numbers",
+  "level": 1,
+  "num_test_cases": 92,
+  "test_cases": [
+    {
+      "inputs": [
+        82,
+        15
+      ],
+      "expected_output": 5.466666666666667
+    },
+    {
+      "inputs": [
+        4,
+        95
+      ],
+      "expected_output": 0.042105263157894736
+    },
+    {
+      "inputs": [
+        36,
+        32
+      ],
+      "expected_output": 1.125
+    },
+    {
+      "inputs": [
+        29,
+        18
+      ],
+      "expected_output": 1.6111111111111112
+    },
+    {
+      "inputs": [
+        95,
+        14
+      ],
+      "expected_output": 6.785714285714286
+    },
+    {
+      "inputs": [
+        87,
+        95
+      ],
+      "expected_output": 0.9157894736842105
+    },
+    {
+      "inputs": [
+        70,
+        12
+      ],
+      "expected_output": 5.833333333333333
+    },
+    {
+      "inputs": [
+        76,
+        55
+      ],
+      "expected_output": 1.3818181818181818
+    },
+    {
+      "inputs": [
+        5,
+        4
+      ],
+      "expected_output": 1.25
+    },
+    {
+      "inputs": [
+        12,
+        28
+      ],
+      "expected_output": 0.42857142857142855
+    },
+    {
+      "inputs": [
+        30,
+        65
+      ],
+      "expected_output": 0.46153846153846156
+    },
+    {
+      "inputs": [
+        78,
+        4
+      ],
+      "expected_output": 19.5
+    },
+    {
+      "inputs": [
+        72,
+        26
+      ],
+      "expected_output": 2.769230769230769
+    },
+    {
+      "inputs": [
+        92,
+        84
+      ],
+      "expected_output": 1.0952380952380953
+    },
+    {
+      "inputs": [
+        90,
+        70
+      ],
+      "expected_output": 1.2857142857142858
+    },
+    {
+      "inputs": [
+        54,
+        29
+      ],
+      "expected_output": 1.8620689655172413
+    },
+    {
+      "inputs": [
+        58,
+        76
+      ],
+      "expected_output": 0.7631578947368421
+    },
+    {
+      "inputs": [
+        36,
+        1
+      ],
+      "expected_output": 36.0
+    },
+    {
+      "inputs": [
+        98,
+        21
+      ],
+      "expected_output": 4.666666666666667
+    },
+    {
+      "inputs": [
+        90,
+        55
+      ],
+      "expected_output": 1.6363636363636365
+    },
+    {
+      "inputs": [
+        -57,
+        -65
+      ],
+      "expected_output": 0.8769230769230769
+    },
+    {
+      "inputs": [
+        -81,
+        -73
+      ],
+      "expected_output": 1.1095890410958904
+    },
+    {
+      "inputs": [
+        -3,
+        -57
+      ],
+      "expected_output": 0.05263157894736842
+    },
+    {
+      "inputs": [
+        -87,
+        -89
+      ],
+      "expected_output": 0.9775280898876404
+    },
+    {
+      "inputs": [
+        -52,
+        -88
+      ],
+      "expected_output": 0.5909090909090909
+    },
+    {
+      "inputs": [
+        -55,
+        -56
+      ],
+      "expected_output": 0.9821428571428571
+    },
+    {
+      "inputs": [
+        -23,
+        -67
+      ],
+      "expected_output": 0.34328358208955223
+    },
+    {
+      "inputs": [
+        -95,
+        -7
+      ],
+      "expected_output": 13.571428571428571
+    },
+    {
+      "inputs": [
+        -42,
+        -32
+      ],
+      "expected_output": 1.3125
+    },
+    {
+      "inputs": [
+        -85,
+        -52
+      ],
+      "expected_output": 1.6346153846153846
+    },
+    {
+      "inputs": [
+        -90,
+        -30
+      ],
+      "expected_output": 3.0
+    },
+    {
+      "inputs": [
+        -63,
+        -20
+      ],
+      "expected_output": 3.15
+    },
+    {
+      "inputs": [
+        -21,
+        -54
+      ],
+      "expected_output": 0.3888888888888889
+    },
+    {
+      "inputs": [
+        -27,
+        -76
+      ],
+      "expected_output": 0.35526315789473684
+    },
+    {
+      "inputs": [
+        -10,
+        -92
+      ],
+      "expected_output": 0.10869565217391304
+    },
+    {
+      "inputs": [
+        -95,
+        -16
+      ],
+      "expected_output": 5.9375
+    },
+    {
+      "inputs": [
+        -71,
+        -2
+      ],
+      "expected_output": 35.5
+    },
+    {
+      "inputs": [
+        -63,
+        -90
+      ],
+      "expected_output": 0.7
+    },
+    {
+      "inputs": [
+        -71,
+        -88
+      ],
+      "expected_output": 0.8068181818181818
+    },
+    {
+      "inputs": [
+        -52,
+        -65
+      ],
+      "expected_output": 0.8
+    },
+    {
+      "inputs": [
+        16,
+        62
+      ],
+      "expected_output": 0.25806451612903225
+    },
+    {
+      "inputs": [
+        -7,
+        -59
+      ],
+      "expected_output": 0.11864406779661017
+    },
+    {
+      "inputs": [
+        -6,
+        -10
+      ],
+      "expected_output": 0.6
+    },
+    {
+      "inputs": [
+        -47,
+        71
+      ],
+      "expected_output": -0.6619718309859155
+    },
+    {
+      "inputs": [
+        -32,
+        79
+      ],
+      "expected_output": -0.4050632911392405
+    },
+    {
+      "inputs": [
+        74,
+        65
+      ],
+      "expected_output": 1.1384615384615384
+    },
+    {
+      "inputs": [
+        -82,
+        55
+      ],
+      "expected_output": -1.490909090909091
+    },
+    {
+      "inputs": [
+        62,
+        -57
+      ],
+      "expected_output": -1.087719298245614
+    },
+    {
+      "inputs": [
+        36,
+        86
+      ],
+      "expected_output": 0.4186046511627907
+    },
+    {
+      "inputs": [
+        -38,
+        -59
+      ],
+      "expected_output": 0.6440677966101694
+    },
+    {
+      "inputs": [
+        18,
+        -3
+      ],
+      "expected_output": -6.0
+    },
+    {
+      "inputs": [
+        -31,
+        63
+      ],
+      "expected_output": -0.49206349206349204
+    },
+    {
+      "inputs": [
+        76,
+        42
+      ],
+      "expected_output": 1.8095238095238095
+    },
+    {
+      "inputs": [
+        -44,
+        75
+      ],
+      "expected_output": -0.5866666666666667
+    },
+    {
+      "inputs": [
+        -17,
+        96
+      ],
+      "expected_output": -0.17708333333333334
+    },
+    {
+      "inputs": [
+        98,
+        -86
+      ],
+      "expected_output": -1.1395348837209303
+    },
+    {
+      "inputs": [
+        -42,
+        -92
+      ],
+      "expected_output": 0.45652173913043476
+    },
+    {
+      "inputs": [
+        -20,
+        2
+      ],
+      "expected_output": -10.0
+    },
+    {
+      "inputs": [
+        -32,
+        -84
+      ],
+      "expected_output": 0.38095238095238093
+    },
+    {
+      "inputs": [
+        -46,
+        45
+      ],
+      "expected_output": -1.0222222222222221
+    },
+    {
+      "inputs": [
+        75.27352529453378,
+        -37.064423840304414
+      ],
+      "expected_output": -2.030883458997148
+    },
+    {
+      "inputs": [
+        31.087733058976,
+        -20.873619787867142
+      ],
+      "expected_output": -1.4893311929081818
+    },
+    {
+      "inputs": [
+        82.90951794810871,
+        -8.229629482520238
+      ],
+      "expected_output": -10.074514062171186
+    },
+    {
+      "inputs": [
+        -47.02396670038951,
+        -50.674498461203314
+      ],
+      "expected_output": 0.9279611664315006
+    },
+    {
+      "inputs": [
+        12.273626832630157,
+        -47.45167829541295
+      ],
+      "expected_output": -0.2586552736073957
+    },
+    {
+      "inputs": [
+        16.9171980447081,
+        79.56457672049538
+      ],
+      "expected_output": 0.21262223393881674
+    },
+    {
+      "inputs": [
+        -20.11989897192055,
+        -56.13584816854333
+      ],
+      "expected_output": 0.3584144468880595
+    },
+    {
+      "inputs": [
+        99.50752129902205,
+        1.9052587352929038
+      ],
+      "expected_output": 52.227825783317726
+    },
+    {
+      "inputs": [
+        -81.81811756524122,
+        -90.57672491505309
+      ],
+      "expected_output": 0.9033017879811167
+    },
+    {
+      "inputs": [
+        -78.07017392986816,
+        25.489208340618006
+      ],
+      "expected_output": -3.062871662650284
+    },
+    {
+      "inputs": [
+        58.415872872592814,
+        -15.568006640063189
+      ],
+      "expected_output": -3.752302669390158
+    },
+    {
+      "inputs": [
+        -87.29445876960858,
+        -23.676142698692644
+      ],
+      "expected_output": 3.6870219900486085
+    },
+    {
+      "inputs": [
+        99.22427604801936,
+        5.822869019827408
+      ],
+      "expected_output": 17.04044444588252
+    },
+    {
+      "inputs": [
+        94.21567552272364,
+        72.15594044689962
+      ],
+      "expected_output": 1.3057230622897644
+    },
+    {
+      "inputs": [
+        -97.70379561143608,
+        44.14436387203892
+      ],
+      "expected_output": -2.213279047233519
+    },
+    {
+      "inputs": [
+        36.34207380531495,
+        7.394066081759036
+      ],
+      "expected_output": 4.915032325038301
+    },
+    {
+      "inputs": [
+        -46.634962009491446,
+        28.1923597159616
+      ],
+      "expected_output": -1.654170224817621
+    },
+    {
+      "inputs": [
+        -77.68956528082471,
+        -13.046949866179006
+      ],
+      "expected_output": 5.95461514589059
+    },
+    {
+      "inputs": [
+        -9.255258734158716,
+        90.76318550421604
+      ],
+      "expected_output": -0.10197150620863565
+    },
+    {
+      "inputs": [
+        75.17058807563882,
+        -47.32218984978185
+      ],
+      "expected_output": -1.5884849858862848
+    },
+    {
+      "inputs": [
+        0,
+        1
+      ],
+      "expected_output": 0.0
+    },
+    {
+      "inputs": [
+        1,
+        1
+      ],
+      "expected_output": 1.0
+    },
+    {
+      "inputs": [
+        1,
+        1
+      ],
+      "expected_output": 1.0
+    },
+    {
+      "inputs": [
+        -1,
+        -1
+      ],
+      "expected_output": 1.0
+    },
+    {
+      "inputs": [
+        -1,
+        1
+      ],
+      "expected_output": -1.0
+    },
+    {
+      "inputs": [
+        1,
+        -1
+      ],
+      "expected_output": -1.0
+    },
+    {
+      "inputs": [
+        1000,
+        1
+      ],
+      "expected_output": 1000.0
+    },
+    {
+      "inputs": [
+        1,
+        1000
+      ],
+      "expected_output": 0.001
+    },
+    {
+      "inputs": [
+        0.1,
+        0.2
+      ],
+      "expected_output": 0.5
+    },
+    {
+      "inputs": [
+        -0.1,
+        -0.2
+      ],
+      "expected_output": 0.5
+    },
+    {
+      "inputs": [
+        100.5,
+        50.25
+      ],
+      "expected_output": 2.0
+    },
+    {
+      "inputs": [
+        -100.5,
+        50.25
+      ],
+      "expected_output": -2.0
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "program_name": "spam_classifier",
+  "num_examples": 25,
+  "examples": [
+    {
+      "inputs": [
+        78,
+        63
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        18,
+        66
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        1,
+        -94
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -31,
+        50
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        2,
+        -30
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        76,
+        147
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -25,
+        -43
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -44,
+        43
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        102,
+        88
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -17,
+        81
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        168,
+        73
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        98,
+        105
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        51,
+        39
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -42,
+        -38
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        106,
+        51
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -20,
+        31
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -88,
+        -92
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -32,
+        -24
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -49,
+        -77
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -46,
+        26
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        24,
+        -41
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        83,
+        123
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        58,
+        54
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -46,
+        37
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        69,
+        43
+      ],
+      "expected_output": "SPAM"
+    }
+  ]
+}

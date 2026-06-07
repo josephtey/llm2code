@@ -1,0 +1,76 @@
+{
+  "program_name": "multiply",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        82,
+        15
+      ],
+      "expected_output": 1230
+    },
+    {
+      "inputs": [
+        4,
+        95
+      ],
+      "expected_output": 380
+    },
+    {
+      "inputs": [
+        36,
+        32
+      ],
+      "expected_output": 1152
+    },
+    {
+      "inputs": [
+        29,
+        18
+      ],
+      "expected_output": 522
+    },
+    {
+      "inputs": [
+        95,
+        14
+      ],
+      "expected_output": 1330
+    },
+    {
+      "inputs": [
+        87,
+        95
+      ],
+      "expected_output": 8265
+    },
+    {
+      "inputs": [
+        70,
+        12
+      ],
+      "expected_output": 840
+    },
+    {
+      "inputs": [
+        76,
+        55
+      ],
+      "expected_output": 4180
+    },
+    {
+      "inputs": [
+        5,
+        4
+      ],
+      "expected_output": 20
+    },
+    {
+      "inputs": [
+        12,
+        28
+      ],
+      "expected_output": 336
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "program_name": "fizzbuzz_single",
+  "num_examples": 100,
+  "examples": [
+    {
+      "inputs": [
+        60
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        141
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        175
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        109
+      ],
+      "expected_output": 109
+    },
+    {
+      "inputs": [
+        152
+      ],
+      "expected_output": 152
+    },
+    {
+      "inputs": [
+        199
+      ],
+      "expected_output": 199
+    },
+    {
+      "inputs": [
+        88
+      ],
+      "expected_output": 88
+    },
+    {
+      "inputs": [
+        38
+      ],
+      "expected_output": 38
+    },
+    {
+      "inputs": [
+        89
+      ],
+      "expected_output": 89
+    },
+    {
+      "inputs": [
+        86
+      ],
+      "expected_output": 86
+    },
+    {
+      "inputs": [
+        49
+      ],
+      "expected_output": 49
+    },
+    {
+      "inputs": [
+        161
+      ],
+      "expected_output": 161
+    },
+    {
+      "inputs": [
+        64
+      ],
+      "expected_output": 64
+    },
+    {
+      "inputs": [
+        167
+      ],
+      "expected_output": 167
+    },
+    {
+      "inputs": [
+        164
+      ],
+      "expected_output": 164
+    },
+    {
+      "inputs": [
+        154
+      ],
+      "expected_output": 154
+    },
+    {
+      "inputs": [
+        17
+      ],
+      "expected_output": 17
+    },
+    {
+      "inputs": [
+        146
+      ],
+      "expected_output": 146
+    },
+    {
+      "inputs": [
+        41
+      ],
+      "expected_output": 41
+    },
+    {
+      "inputs": [
+        128
+      ],
+      "expected_output": 128
+    },
+    {
+      "inputs": [
+        176
+      ],
+      "expected_output": 176
+    },
+    {
+      "inputs": [
+        59
+      ],
+      "expected_output": 59
+    },
+    {
+      "inputs": [
+        112
+      ],
+      "expected_output": 112
+    },
+    {
+      "inputs": [
+        91
+      ],
+      "expected_output": 91
+    },
+    {
+      "inputs": [
+        15
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        66
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        110
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        152
+      ],
+      "expected_output": 152
+    },
+    {
+      "inputs": [
+        38
+      ],
+      "expected_output": 38
+    },
+    {
+      "inputs": [
+        64
+      ],
+      "expected_output": 64
+    },
+    {
+      "inputs": [
+        135
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        192
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        130
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        152
+      ],
+      "expected_output": 152
+    },
+    {
+      "inputs": [
+        120
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        3
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        25
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        120
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        183
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        95
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        75
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        192
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        20
+      ],
+      "expected_output": "Gamma"
+    }
+  ]
+}

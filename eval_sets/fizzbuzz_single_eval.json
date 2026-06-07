@@ -1,0 +1,608 @@
+{
+  "program_name": "fizzbuzz_single",
+  "program_description": "Return Fizz, Buzz, FizzBuzz, or number",
+  "level": 4,
+  "num_test_cases": 100,
+  "test_cases": [
+    {
+      "inputs": [
+        60
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        15
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        135
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        120
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        120
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        75
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        60
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        270
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        45
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        285
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        210
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        30
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        15
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        45
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        105
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        120
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        255
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        300
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        15
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        270
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        105
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        270
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        210
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        120
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        225
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        141
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        66
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        192
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        3
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        183
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        192
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        39
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        168
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        102
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        81
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        66
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        36
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        51
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        183
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        81
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        24
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        21
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        93
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        24
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        84
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        84
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        144
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        63
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        192
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        9
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        175
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        110
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        130
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        25
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        95
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        20
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        130
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        70
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        155
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        145
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        85
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        140
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        50
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        170
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        20
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        10
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        160
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        55
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        185
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        70
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        20
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        55
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        25
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        95
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        65
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        109
+      ],
+      "expected_output": 109
+    },
+    {
+      "inputs": [
+        152
+      ],
+      "expected_output": 152
+    },
+    {
+      "inputs": [
+        199
+      ],
+      "expected_output": 199
+    },
+    {
+      "inputs": [
+        88
+      ],
+      "expected_output": 88
+    },
+    {
+      "inputs": [
+        38
+      ],
+      "expected_output": 38
+    },
+    {
+      "inputs": [
+        89
+      ],
+      "expected_output": 89
+    },
+    {
+      "inputs": [
+        86
+      ],
+      "expected_output": 86
+    },
+    {
+      "inputs": [
+        49
+      ],
+      "expected_output": 49
+    },
+    {
+      "inputs": [
+        161
+      ],
+      "expected_output": 161
+    },
+    {
+      "inputs": [
+        64
+      ],
+      "expected_output": 64
+    },
+    {
+      "inputs": [
+        167
+      ],
+      "expected_output": 167
+    },
+    {
+      "inputs": [
+        164
+      ],
+      "expected_output": 164
+    },
+    {
+      "inputs": [
+        154
+      ],
+      "expected_output": 154
+    },
+    {
+      "inputs": [
+        17
+      ],
+      "expected_output": 17
+    },
+    {
+      "inputs": [
+        146
+      ],
+      "expected_output": 146
+    },
+    {
+      "inputs": [
+        152
+      ],
+      "expected_output": 152
+    },
+    {
+      "inputs": [
+        41
+      ],
+      "expected_output": 41
+    },
+    {
+      "inputs": [
+        128
+      ],
+      "expected_output": 128
+    },
+    {
+      "inputs": [
+        176
+      ],
+      "expected_output": 176
+    },
+    {
+      "inputs": [
+        59
+      ],
+      "expected_output": 59
+    },
+    {
+      "inputs": [
+        38
+      ],
+      "expected_output": 38
+    },
+    {
+      "inputs": [
+        112
+      ],
+      "expected_output": 112
+    },
+    {
+      "inputs": [
+        91
+      ],
+      "expected_output": 91
+    },
+    {
+      "inputs": [
+        64
+      ],
+      "expected_output": 64
+    },
+    {
+      "inputs": [
+        152
+      ],
+      "expected_output": 152
+    }
+  ]
+}

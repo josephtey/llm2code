@@ -1,0 +1,380 @@
+{
+  "program_name": "dict_value_lookup",
+  "num_examples": 25,
+  "examples": [
+    {
+      "inputs": [
+        {
+          "key0": -44,
+          "key1": 139
+        },
+        "missing_key"
+      ],
+      "expected_output": "N0"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 6,
+          "key1": 125,
+          "key2": 33,
+          "key3": 146,
+          "key4": 148,
+          "key5": -36,
+          "key6": -33,
+          "key7": -42,
+          "key8": 30
+        },
+        "key6"
+      ],
+      "expected_output": "N1"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 143,
+          "key1": 136,
+          "key2": 126,
+          "key3": 1,
+          "key4": 132,
+          "key5": 29,
+          "key6": 52,
+          "key7": 121,
+          "key8": 116,
+          "zero_key": 0
+        },
+        "zero_key"
+      ],
+      "expected_output": "N2"
+    },
+    {
+      "inputs": [
+        {
+          "key0": -8,
+          "key1": 54,
+          "key2": 74,
+          "key3": 73,
+          "small_key": 4
+        },
+        "small_key"
+      ],
+      "expected_output": "N3"
+    },
+    {
+      "inputs": [
+        {
+          "key0": -11,
+          "key1": 19,
+          "key2": 22,
+          "key3": 104,
+          "key4": 3,
+          "key5": 133,
+          "key6": 37,
+          "key7": 2,
+          "key8": 125,
+          "medium_key": 91
+        },
+        "medium_key"
+      ],
+      "expected_output": "N4"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 123,
+          "key1": 87,
+          "key2": 34,
+          "key3": -43,
+          "key4": -21,
+          "key5": 16,
+          "key6": -5,
+          "large_key": 397
+        },
+        "large_key"
+      ],
+      "expected_output": "N5"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 12,
+          "key1": 7,
+          "key2": -15,
+          "key3": 138,
+          "key4": -24
+        },
+        "missing_key"
+      ],
+      "expected_output": "N0"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 4,
+          "key1": -37
+        },
+        "key1"
+      ],
+      "expected_output": "N1"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 62,
+          "key1": 82,
+          "key2": 65,
+          "key3": -20,
+          "key4": 13,
+          "key5": 7,
+          "zero_key": 0
+        },
+        "zero_key"
+      ],
+      "expected_output": "N2"
+    },
+    {
+      "inputs": [
+        {
+          "key0": -35,
+          "key1": -8,
+          "key2": 47,
+          "key3": -50,
+          "key4": 49,
+          "key5": 17,
+          "key6": 150,
+          "small_key": 8
+        },
+        "small_key"
+      ],
+      "expected_output": "N3"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 79,
+          "key1": 75,
+          "key2": 14,
+          "key3": -37,
+          "key4": -27,
+          "medium_key": 91
+        },
+        "medium_key"
+      ],
+      "expected_output": "N4"
+    },
+    {
+      "inputs": [
+        {
+          "key0": -41,
+          "key1": -23,
+          "key2": 102,
+          "key3": 61,
+          "key4": 38,
+          "large_key": 473
+        },
+        "large_key"
+      ],
+      "expected_output": "N5"
+    },
+    {
+      "inputs": [
+        {
+          "key0": -28,
+          "key1": 101,
+          "key2": 58,
+          "key3": -42,
+          "key4": -43,
+          "key5": -27,
+          "key6": 5,
+          "key7": 9,
+          "key8": 79
+        },
+        "missing_key"
+      ],
+      "expected_output": "N0"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 51,
+          "key1": 114,
+          "key2": 67,
+          "key3": -14,
+          "key4": -3,
+          "key5": -15,
+          "key6": 13,
+          "key7": 140
+        },
+        "key4"
+      ],
+      "expected_output": "N1"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 36,
+          "key1": -45,
+          "zero_key": 0
+        },
+        "zero_key"
+      ],
+      "expected_output": "N2"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 58,
+          "key1": 128,
+          "key2": 137,
+          "key3": 150,
+          "key4": 92,
+          "small_key": 8
+        },
+        "small_key"
+      ],
+      "expected_output": "N3"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 20,
+          "key1": -39,
+          "key2": -50,
+          "key3": 35,
+          "key4": 147,
+          "key5": -17,
+          "key6": 113,
+          "medium_key": 43
+        },
+        "medium_key"
+      ],
+      "expected_output": "N4"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 61,
+          "key1": 105,
+          "key2": 80,
+          "key3": -21,
+          "key4": 48,
+          "key5": 97,
+          "large_key": 197
+        },
+        "large_key"
+      ],
+      "expected_output": "N5"
+    },
+    {
+      "inputs": [
+        {
+          "key0": -44,
+          "key1": 93,
+          "key2": 0,
+          "key3": 133,
+          "key4": 116,
+          "key5": 129,
+          "key6": 89,
+          "key7": 57,
+          "key8": 6,
+          "key9": 64
+        },
+        "missing_key"
+      ],
+      "expected_output": "N0"
+    },
+    {
+      "inputs": [
+        {
+          "key0": -43,
+          "key1": 99,
+          "key2": 52,
+          "key3": 42,
+          "key4": 6,
+          "key5": -15,
+          "key6": 80,
+          "key7": 76,
+          "key8": -27,
+          "key9": 143
+        },
+        "key0"
+      ],
+      "expected_output": "N1"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 91,
+          "key1": 8,
+          "key2": 100,
+          "key3": 6,
+          "key4": -49,
+          "key5": -32,
+          "key6": 131,
+          "key7": 111,
+          "key8": -35,
+          "key9": 8,
+          "zero_key": 0
+        },
+        "zero_key"
+      ],
+      "expected_output": "N2"
+    },
+    {
+      "inputs": [
+        {
+          "key0": -2,
+          "key1": 25,
+          "key2": 5,
+          "small_key": 1
+        },
+        "small_key"
+      ],
+      "expected_output": "N3"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 139,
+          "key1": 63,
+          "key2": 91,
+          "medium_key": 64
+        },
+        "medium_key"
+      ],
+      "expected_output": "N4"
+    },
+    {
+      "inputs": [
+        {
+          "key0": -39,
+          "key1": 131,
+          "key2": 61,
+          "key3": -50,
+          "key4": 83,
+          "large_key": 375
+        },
+        "large_key"
+      ],
+      "expected_output": "N5"
+    },
+    {
+      "inputs": [
+        {
+          "key0": 21,
+          "key1": -49,
+          "key2": 144,
+          "key3": -10,
+          "key4": 128,
+          "key5": 58,
+          "key6": 37,
+          "key7": 21,
+          "key8": -11,
+          "key9": 5
+        },
+        "missing_key"
+      ],
+      "expected_output": "N0"
+    }
+  ]
+}

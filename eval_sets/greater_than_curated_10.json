@@ -1,0 +1,76 @@
+{
+  "program_name": "greater_than",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        78,
+        63
+      ],
+      "expected_output": true
+    },
+    {
+      "inputs": [
+        47,
+        71
+      ],
+      "expected_output": false
+    },
+    {
+      "inputs": [
+        1,
+        -94
+      ],
+      "expected_output": true
+    },
+    {
+      "inputs": [
+        80,
+        88
+      ],
+      "expected_output": false
+    },
+    {
+      "inputs": [
+        2,
+        -30
+      ],
+      "expected_output": true
+    },
+    {
+      "inputs": [
+        -89,
+        -5
+      ],
+      "expected_output": false
+    },
+    {
+      "inputs": [
+        -25,
+        -43
+      ],
+      "expected_output": true
+    },
+    {
+      "inputs": [
+        -42,
+        56
+      ],
+      "expected_output": false
+    },
+    {
+      "inputs": [
+        102,
+        88
+      ],
+      "expected_output": true
+    },
+    {
+      "inputs": [
+        -26,
+        -16
+      ],
+      "expected_output": false
+    }
+  ]
+}

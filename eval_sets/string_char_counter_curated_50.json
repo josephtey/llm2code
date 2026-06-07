@@ -1,0 +1,356 @@
+{
+  "program_name": "string_char_counter",
+  "num_examples": 50,
+  "examples": [
+    {
+      "inputs": [
+        "acbf",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "dbxcd",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "fheydaedeccy",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "czfzeczzadbd",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "xxxxxxxxxxxxxbxx",
+        "x"
+      ],
+      "expected_output": "K4"
+    },
+    {
+      "inputs": [
+        "adabeabfebegagfcbh",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "bgxhgddbha",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "ffyycee",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "hzzzzzf",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "xbxddxxxxxxxxx",
+        "x"
+      ],
+      "expected_output": "K4"
+    },
+    {
+      "inputs": [
+        "adcccadahac",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "ecehx",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "bcecgyyfdeg",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "cczzfzc",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "fhxxxxxxxdxxxxxx",
+        "x"
+      ],
+      "expected_output": "K4"
+    },
+    {
+      "inputs": [
+        "hcbafghggddgbcfffafe",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "hx",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "yby",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "zzzgze",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "xxdxxxccxxxxxxxa",
+        "x"
+      ],
+      "expected_output": "K4"
+    },
+    {
+      "inputs": [
+        "bdhfefgg",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "efx",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "efyyddhfb",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "eazgfhbzdza",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "xxxxhxxxx",
+        "x"
+      ],
+      "expected_output": "K4"
+    },
+    {
+      "inputs": [
+        "ggdahefb",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "heebbbedxfe",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "ydgdgecybe",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "eazedzzzcahgz",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "xxbfxxxxxxxxb",
+        "x"
+      ],
+      "expected_output": "K4"
+    },
+    {
+      "inputs": [
+        "dhdcbecehdbheaaa",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "xfbchhghcb",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "hdfbbyycadb",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "bagccgzzdceaz",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "xgxxxfxxxx",
+        "x"
+      ],
+      "expected_output": "K4"
+    },
+    {
+      "inputs": [
+        "gdadhe",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "bfx",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "ehdaygydh",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "zdzeaafzafzh",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "xxxxxxxxhxexgx",
+        "x"
+      ],
+      "expected_output": "K4"
+    },
+    {
+      "inputs": [
+        "gaffecfaddhhcebhgc",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "fxegc",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "ydgfgyhdf",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "zzzdfh",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "axxaxxxxx",
+        "x"
+      ],
+      "expected_output": "K4"
+    },
+    {
+      "inputs": [
+        "ebgegeacahhgcahha",
+        "z"
+      ],
+      "expected_output": "K0"
+    },
+    {
+      "inputs": [
+        "ax",
+        "x"
+      ],
+      "expected_output": "K1"
+    },
+    {
+      "inputs": [
+        "cccdbyhhyc",
+        "y"
+      ],
+      "expected_output": "K2"
+    },
+    {
+      "inputs": [
+        "czfcfgzczhzz",
+        "z"
+      ],
+      "expected_output": "K3"
+    },
+    {
+      "inputs": [
+        "fxxxxxxxxhxexxxxxf",
+        "x"
+      ],
+      "expected_output": "K4"
+    }
+  ]
+}

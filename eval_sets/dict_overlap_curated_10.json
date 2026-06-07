@@ -1,0 +1,211 @@
+{
+  "program_name": "dict_overlap",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        {
+          "a0": 4
+        },
+        {
+          "b0": 32,
+          "b1": 29,
+          "b2": 18
+        }
+      ],
+      "expected_output": "V0"
+    },
+    {
+      "inputs": [
+        {
+          "a0": 35,
+          "a1": 9,
+          "a2": 28,
+          "a3": 73,
+          "common": 51
+        },
+        {
+          "b0": 28,
+          "b1": 84,
+          "b2": 64,
+          "common": 83
+        }
+      ],
+      "expected_output": "V1"
+    },
+    {
+      "inputs": [
+        {
+          "a0": 8,
+          "a1": 52,
+          "common1": 69,
+          "common2": 69
+        },
+        {
+          "b0": 14,
+          "b1": 32,
+          "b2": 25,
+          "b3": 25,
+          "common1": 58,
+          "common2": 58
+        }
+      ],
+      "expected_output": "V2"
+    },
+    {
+      "inputs": [
+        {
+          "a0": 27,
+          "a1": 88,
+          "common0": 14,
+          "common1": 100,
+          "common2": 53
+        },
+        {
+          "b0": 86,
+          "common0": 46,
+          "common1": 72,
+          "common2": 80
+        }
+      ],
+      "expected_output": "V3"
+    },
+    {
+      "inputs": [
+        {
+          "a0": 20,
+          "a1": 91,
+          "a2": 28,
+          "common0": 53,
+          "common1": 70,
+          "common2": 54,
+          "common3": 27,
+          "common4": 50,
+          "common5": 75,
+          "common6": 3,
+          "common7": 74,
+          "common8": 62
+        },
+        {
+          "b0": 54,
+          "common0": 43,
+          "common1": 60,
+          "common2": 8,
+          "common3": 54,
+          "common4": 99,
+          "common5": 90,
+          "common6": 98,
+          "common7": 49,
+          "common8": 1
+        }
+      ],
+      "expected_output": "V4"
+    },
+    {
+      "inputs": [
+        {
+          "a0": 87
+        },
+        {
+          "b0": 12,
+          "b1": 76,
+          "b2": 55,
+          "b3": 5,
+          "b4": 4
+        }
+      ],
+      "expected_output": "V0"
+    },
+    {
+      "inputs": [
+        {
+          "a0": 19,
+          "a1": 34,
+          "a2": 18,
+          "a3": 32,
+          "common": 75
+        },
+        {
+          "b0": 69,
+          "b1": 34,
+          "b2": 96,
+          "b3": 75,
+          "b4": 55,
+          "common": 52
+        }
+      ],
+      "expected_output": "V1"
+    },
+    {
+      "inputs": [
+        {
+          "a0": 55,
+          "a1": 24,
+          "a2": 36,
+          "common1": 7,
+          "common2": 7
+        },
+        {
+          "b0": 32,
+          "b1": 10,
+          "b2": 57,
+          "b3": 71,
+          "b4": 13,
+          "common1": 84,
+          "common2": 84
+        }
+      ],
+      "expected_output": "V2"
+    },
+    {
+      "inputs": [
+        {
+          "a0": 31,
+          "common0": 53,
+          "common1": 23,
+          "common2": 43,
+          "common3": 86,
+          "common4": 32
+        },
+        {
+          "b0": 23,
+          "common0": 4,
+          "common1": 95,
+          "common2": 53,
+          "common3": 95,
+          "common4": 35
+        }
+      ],
+      "expected_output": "V3"
+    },
+    {
+      "inputs": [
+        {
+          "a0": 97,
+          "a1": 50,
+          "common0": 95,
+          "common1": 78,
+          "common2": 63,
+          "common3": 35,
+          "common4": 63,
+          "common5": 50,
+          "common6": 86,
+          "common7": 52
+        },
+        {
+          "b0": 69,
+          "b1": 96,
+          "common0": 70,
+          "common1": 29,
+          "common2": 29,
+          "common3": 56,
+          "common4": 4,
+          "common5": 44,
+          "common6": 87,
+          "common7": 93
+        }
+      ],
+      "expected_output": "V4"
+    }
+  ]
+}

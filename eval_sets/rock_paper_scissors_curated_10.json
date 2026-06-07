@@ -1,0 +1,76 @@
+{
+  "program_name": "rock_paper_scissors",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        "alpha",
+        "alpha"
+      ],
+      "expected_output": "Z"
+    },
+    {
+      "inputs": [
+        "alpha",
+        "beta"
+      ],
+      "expected_output": "Y"
+    },
+    {
+      "inputs": [
+        "alpha",
+        "gamma"
+      ],
+      "expected_output": "X"
+    },
+    {
+      "inputs": [
+        "beta",
+        "beta"
+      ],
+      "expected_output": "Z"
+    },
+    {
+      "inputs": [
+        "beta",
+        "gamma"
+      ],
+      "expected_output": "Y"
+    },
+    {
+      "inputs": [
+        "beta",
+        "alpha"
+      ],
+      "expected_output": "X"
+    },
+    {
+      "inputs": [
+        "gamma",
+        "gamma"
+      ],
+      "expected_output": "Z"
+    },
+    {
+      "inputs": [
+        "gamma",
+        "alpha"
+      ],
+      "expected_output": "Y"
+    },
+    {
+      "inputs": [
+        "gamma",
+        "beta"
+      ],
+      "expected_output": "X"
+    },
+    {
+      "inputs": [
+        "alpha",
+        "alpha"
+      ],
+      "expected_output": "Z"
+    }
+  ]
+}

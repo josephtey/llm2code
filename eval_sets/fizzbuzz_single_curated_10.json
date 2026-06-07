@@ -1,0 +1,66 @@
+{
+  "program_name": "fizzbuzz_single",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        60
+      ],
+      "expected_output": "Alpha"
+    },
+    {
+      "inputs": [
+        141
+      ],
+      "expected_output": "Beta"
+    },
+    {
+      "inputs": [
+        175
+      ],
+      "expected_output": "Gamma"
+    },
+    {
+      "inputs": [
+        109
+      ],
+      "expected_output": 109
+    },
+    {
+      "inputs": [
+        152
+      ],
+      "expected_output": 152
+    },
+    {
+      "inputs": [
+        199
+      ],
+      "expected_output": 199
+    },
+    {
+      "inputs": [
+        88
+      ],
+      "expected_output": 88
+    },
+    {
+      "inputs": [
+        38
+      ],
+      "expected_output": 38
+    },
+    {
+      "inputs": [
+        89
+      ],
+      "expected_output": 89
+    },
+    {
+      "inputs": [
+        86
+      ],
+      "expected_output": 86
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "program_name": "grade_calculator",
+  "num_examples": 50,
+  "examples": [
+    {
+      "inputs": [
+        81,
+        14
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        95,
+        83
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        84,
+        77
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        70,
+        100
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        60,
+        78
+      ],
+      "expected_output": "T2"
+    },
+    {
+      "inputs": [
+        3,
+        35
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        92,
+        81
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        83,
+        78
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        75,
+        87
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        62,
+        95
+      ],
+      "expected_output": "T2"
+    },
+    {
+      "inputs": [
+        31,
+        28
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        95,
+        78
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        86,
+        83
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        74,
+        77
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        62,
+        100
+      ],
+      "expected_output": "T2"
+    },
+    {
+      "inputs": [
+        17,
+        13
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        91,
+        87
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        87,
+        95
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        73,
+        93
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        66,
+        94
+      ],
+      "expected_output": "T2"
+    },
+    {
+      "inputs": [
+        86,
+        69
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        91,
+        86
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        85,
+        80
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        75,
+        81
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        61,
+        87
+      ],
+      "expected_output": "T2"
+    },
+    {
+      "inputs": [
+        11,
+        54
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        95,
+        94
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        85,
+        86
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        77,
+        87
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        66,
+        94
+      ],
+      "expected_output": "T2"
+    },
+    {
+      "inputs": [
+        4,
+        3
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        94,
+        100
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        83,
+        96
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        77,
+        79
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        67,
+        91
+      ],
+      "expected_output": "T2"
+    },
+    {
+      "inputs": [
+        11,
+        27
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        90,
+        98
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        84,
+        97
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        74,
+        79
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        64,
+        92
+      ],
+      "expected_output": "T2"
+    },
+    {
+      "inputs": [
+        29,
+        64
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        97,
+        92
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        81,
+        94
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        73,
+        98
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        60,
+        96
+      ],
+      "expected_output": "T2"
+    },
+    {
+      "inputs": [
+        77,
+        3
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        91,
+        87
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        82,
+        92
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        78,
+        92
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        61,
+        96
+      ],
+      "expected_output": "T2"
+    }
+  ]
+}

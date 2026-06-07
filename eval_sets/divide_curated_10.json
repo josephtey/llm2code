@@ -1,0 +1,76 @@
+{
+  "program_name": "divide",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        82,
+        15
+      ],
+      "expected_output": 5.466666666666667
+    },
+    {
+      "inputs": [
+        4,
+        95
+      ],
+      "expected_output": 0.042105263157894736
+    },
+    {
+      "inputs": [
+        36,
+        32
+      ],
+      "expected_output": 1.125
+    },
+    {
+      "inputs": [
+        29,
+        18
+      ],
+      "expected_output": 1.6111111111111112
+    },
+    {
+      "inputs": [
+        95,
+        14
+      ],
+      "expected_output": 6.785714285714286
+    },
+    {
+      "inputs": [
+        87,
+        95
+      ],
+      "expected_output": 0.9157894736842105
+    },
+    {
+      "inputs": [
+        70,
+        12
+      ],
+      "expected_output": 5.833333333333333
+    },
+    {
+      "inputs": [
+        76,
+        55
+      ],
+      "expected_output": 1.3818181818181818
+    },
+    {
+      "inputs": [
+        5,
+        4
+      ],
+      "expected_output": 1.25
+    },
+    {
+      "inputs": [
+        12,
+        28
+      ],
+      "expected_output": 0.42857142857142855
+    }
+  ]
+}

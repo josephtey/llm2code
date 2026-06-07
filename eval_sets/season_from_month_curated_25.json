@@ -1,0 +1,156 @@
+{
+  "program_name": "season_from_month",
+  "num_examples": 25,
+  "examples": [
+    {
+      "inputs": [
+        2
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        3
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        7
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        10
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        0
+      ],
+      "expected_output": "invalid"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        11
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        -1
+      ],
+      "expected_output": "invalid"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        11
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        13
+      ],
+      "expected_output": "invalid"
+    },
+    {
+      "inputs": [
+        2
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        3
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        7
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        10
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        14
+      ],
+      "expected_output": "invalid"
+    },
+    {
+      "inputs": [
+        1
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        11
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        100
+      ],
+      "expected_output": "invalid"
+    }
+  ]
+}

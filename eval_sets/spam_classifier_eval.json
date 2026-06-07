@@ -1,0 +1,708 @@
+{
+  "program_name": "spam_classifier",
+  "program_description": "Simple conditional classifier",
+  "level": 2,
+  "num_test_cases": 100,
+  "test_cases": [
+    {
+      "inputs": [
+        78,
+        63
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        1,
+        -94
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        2,
+        -30
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -25,
+        -43
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        102,
+        88
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        168,
+        73
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        51,
+        39
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        106,
+        51
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -88,
+        -92
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -49,
+        -77
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        24,
+        -41
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        58,
+        54
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        69,
+        43
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        167,
+        83
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        149,
+        79
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        36,
+        7
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        90,
+        14
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -28,
+        -29
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        115,
+        94
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        133,
+        78
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        23,
+        -13
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -33,
+        -61
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        139,
+        95
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -62,
+        -74
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        10,
+        -3
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        36,
+        -9
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        88,
+        54
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        5,
+        -89
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        86,
+        17
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -20,
+        -69
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -9,
+        -80
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        56,
+        -25
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        105,
+        58
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        72,
+        47
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        89,
+        80
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -4,
+        -89
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        57,
+        -42
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -15,
+        -26
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -28,
+        -41
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        33,
+        -3
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        98,
+        16
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        14,
+        -7
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        40,
+        -6
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        39,
+        -47
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        58,
+        -32
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        157,
+        74
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -4,
+        -82
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        84,
+        62
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        130,
+        36
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -17,
+        -38
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        18,
+        66
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -31,
+        50
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        76,
+        147
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -44,
+        43
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -17,
+        81
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        98,
+        105
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -42,
+        -38
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -20,
+        31
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -32,
+        -24
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -46,
+        26
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        83,
+        123
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -46,
+        37
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        27,
+        77
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        64,
+        122
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -64,
+        -31
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -65,
+        -34
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        90,
+        161
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        37,
+        70
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        91,
+        165
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        9,
+        83
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        2,
+        48
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -44,
+        -27
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        30,
+        93
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -77,
+        19
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -88,
+        -74
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -61,
+        19
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -60,
+        27
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        8,
+        84
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -84,
+        -35
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -3,
+        73
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        19,
+        86
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -36,
+        34
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -98,
+        -11
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        84,
+        98
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        74,
+        142
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        92,
+        126
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        96,
+        178
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -13,
+        1
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -25,
+        30
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -60,
+        -2
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -100,
+        -8
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        84,
+        117
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        28,
+        125
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -55,
+        9
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -73,
+        7
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -24,
+        57
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        29,
+        106
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -50,
+        -31
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -5,
+        92
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -59,
+        10
+      ],
+      "expected_output": "NOT SPAM"
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "program_name": "max",
+  "num_examples": 25,
+  "examples": [
+    {
+      "inputs": [
+        78,
+        63
+      ],
+      "expected_output": 78
+    },
+    {
+      "inputs": [
+        1,
+        -94
+      ],
+      "expected_output": 1
+    },
+    {
+      "inputs": [
+        2,
+        -30
+      ],
+      "expected_output": 2
+    },
+    {
+      "inputs": [
+        -25,
+        -43
+      ],
+      "expected_output": -25
+    },
+    {
+      "inputs": [
+        102,
+        88
+      ],
+      "expected_output": 102
+    },
+    {
+      "inputs": [
+        168,
+        73
+      ],
+      "expected_output": 168
+    },
+    {
+      "inputs": [
+        51,
+        39
+      ],
+      "expected_output": 51
+    },
+    {
+      "inputs": [
+        106,
+        51
+      ],
+      "expected_output": 106
+    },
+    {
+      "inputs": [
+        -88,
+        -92
+      ],
+      "expected_output": -88
+    },
+    {
+      "inputs": [
+        -49,
+        -77
+      ],
+      "expected_output": -49
+    },
+    {
+      "inputs": [
+        24,
+        -41
+      ],
+      "expected_output": 24
+    },
+    {
+      "inputs": [
+        58,
+        54
+      ],
+      "expected_output": 58
+    },
+    {
+      "inputs": [
+        69,
+        43
+      ],
+      "expected_output": 69
+    },
+    {
+      "inputs": [
+        167,
+        83
+      ],
+      "expected_output": 167
+    },
+    {
+      "inputs": [
+        149,
+        79
+      ],
+      "expected_output": 149
+    },
+    {
+      "inputs": [
+        36,
+        7
+      ],
+      "expected_output": 36
+    },
+    {
+      "inputs": [
+        90,
+        14
+      ],
+      "expected_output": 90
+    },
+    {
+      "inputs": [
+        -28,
+        -29
+      ],
+      "expected_output": -28
+    },
+    {
+      "inputs": [
+        115,
+        94
+      ],
+      "expected_output": 115
+    },
+    {
+      "inputs": [
+        133,
+        78
+      ],
+      "expected_output": 133
+    },
+    {
+      "inputs": [
+        23,
+        -13
+      ],
+      "expected_output": 23
+    },
+    {
+      "inputs": [
+        -33,
+        -61
+      ],
+      "expected_output": -33
+    },
+    {
+      "inputs": [
+        139,
+        95
+      ],
+      "expected_output": 139
+    },
+    {
+      "inputs": [
+        -62,
+        -74
+      ],
+      "expected_output": -62
+    },
+    {
+      "inputs": [
+        10,
+        -3
+      ],
+      "expected_output": 10
+    }
+  ]
+}

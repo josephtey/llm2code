@@ -1,0 +1,76 @@
+{
+  "program_name": "grade_calculator",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        81,
+        14
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        95,
+        83
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        84,
+        77
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        70,
+        100
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        60,
+        78
+      ],
+      "expected_output": "T2"
+    },
+    {
+      "inputs": [
+        3,
+        35
+      ],
+      "expected_output": "T1"
+    },
+    {
+      "inputs": [
+        92,
+        81
+      ],
+      "expected_output": "T5"
+    },
+    {
+      "inputs": [
+        83,
+        78
+      ],
+      "expected_output": "T4"
+    },
+    {
+      "inputs": [
+        75,
+        87
+      ],
+      "expected_output": "T3"
+    },
+    {
+      "inputs": [
+        62,
+        95
+      ],
+      "expected_output": "T2"
+    }
+  ]
+}

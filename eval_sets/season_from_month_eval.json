@@ -1,0 +1,596 @@
+{
+  "program_name": "season_from_month",
+  "program_description": "Return season name from month number",
+  "level": 4,
+  "num_test_cases": 98,
+  "test_cases": [
+    {
+      "inputs": [
+        2
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        2
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        1
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        2
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        2
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        2
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        2
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        2
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        1
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        3
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        3
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        3
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        4
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        3
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        4
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        4
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        3
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        3
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        4
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        4
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        7
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        7
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        7
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        7
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        7
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        8
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        7
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        8
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        7
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        8
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        7
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        8
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        10
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        11
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        11
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        10
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        11
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        9
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        11
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        9
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        9
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        11
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        9
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        10
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        9
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        9
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        9
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        10
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        10
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        10
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        11
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        10
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        0
+      ],
+      "expected_output": "invalid"
+    },
+    {
+      "inputs": [
+        -1
+      ],
+      "expected_output": "invalid"
+    },
+    {
+      "inputs": [
+        13
+      ],
+      "expected_output": "invalid"
+    },
+    {
+      "inputs": [
+        14
+      ],
+      "expected_output": "invalid"
+    },
+    {
+      "inputs": [
+        100
+      ],
+      "expected_output": "invalid"
+    },
+    {
+      "inputs": [
+        -12
+      ],
+      "expected_output": "invalid"
+    },
+    {
+      "inputs": [
+        1
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        2
+      ],
+      "expected_output": "group_a"
+    },
+    {
+      "inputs": [
+        3
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        4
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        5
+      ],
+      "expected_output": "group_b"
+    },
+    {
+      "inputs": [
+        6
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        7
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        8
+      ],
+      "expected_output": "group_c"
+    },
+    {
+      "inputs": [
+        9
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        10
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        11
+      ],
+      "expected_output": "group_d"
+    },
+    {
+      "inputs": [
+        12
+      ],
+      "expected_output": "group_a"
+    }
+  ]
+}

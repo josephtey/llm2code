@@ -1,0 +1,147 @@
+{
+  "program_name": "sum_list",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        [
+          2,
+          48
+        ]
+      ],
+      "expected_output": 50
+    },
+    {
+      "inputs": [
+        [
+          16,
+          15,
+          9,
+          48,
+          7
+        ]
+      ],
+      "expected_output": 95
+    },
+    {
+      "inputs": [
+        [
+          6,
+          38,
+          28,
+          3,
+          2,
+          6,
+          14,
+          15,
+          33
+        ]
+      ],
+      "expected_output": 145
+    },
+    {
+      "inputs": [
+        [
+          2,
+          36,
+          13,
+          46,
+          42,
+          45,
+          35,
+          27,
+          15,
+          29
+        ]
+      ],
+      "expected_output": 290
+    },
+    {
+      "inputs": [
+        [
+          18,
+          1,
+          49,
+          11,
+          45,
+          28,
+          22,
+          18,
+          10,
+          14
+        ]
+      ],
+      "expected_output": 216
+    },
+    {
+      "inputs": [
+        [
+          7,
+          6,
+          25,
+          7,
+          23,
+          23
+        ]
+      ],
+      "expected_output": 91
+    },
+    {
+      "inputs": [
+        [
+          17,
+          3,
+          47,
+          30,
+          35,
+          8,
+          25,
+          6,
+          36,
+          19
+        ]
+      ],
+      "expected_output": 226
+    },
+    {
+      "inputs": [
+        [
+          24,
+          37,
+          13,
+          46,
+          5,
+          3,
+          43,
+          15,
+          50,
+          19
+        ]
+      ],
+      "expected_output": 255
+    },
+    {
+      "inputs": [
+        [
+          15,
+          7
+        ]
+      ],
+      "expected_output": 22
+    },
+    {
+      "inputs": [
+        [
+          18,
+          30,
+          41,
+          24,
+          11,
+          24,
+          23
+        ]
+      ],
+      "expected_output": 171
+    }
+  ]
+}

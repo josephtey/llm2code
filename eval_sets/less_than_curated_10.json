@@ -1,0 +1,76 @@
+{
+  "program_name": "less_than",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        63,
+        78
+      ],
+      "expected_output": true
+    },
+    {
+      "inputs": [
+        71,
+        47
+      ],
+      "expected_output": false
+    },
+    {
+      "inputs": [
+        -94,
+        1
+      ],
+      "expected_output": true
+    },
+    {
+      "inputs": [
+        88,
+        80
+      ],
+      "expected_output": false
+    },
+    {
+      "inputs": [
+        -30,
+        2
+      ],
+      "expected_output": true
+    },
+    {
+      "inputs": [
+        -5,
+        -89
+      ],
+      "expected_output": false
+    },
+    {
+      "inputs": [
+        -43,
+        -25
+      ],
+      "expected_output": true
+    },
+    {
+      "inputs": [
+        56,
+        -42
+      ],
+      "expected_output": false
+    },
+    {
+      "inputs": [
+        88,
+        102
+      ],
+      "expected_output": true
+    },
+    {
+      "inputs": [
+        -16,
+        -26
+      ],
+      "expected_output": false
+    }
+  ]
+}

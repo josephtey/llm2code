@@ -1,0 +1,76 @@
+{
+  "program_name": "a_plus_2b",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        82,
+        15
+      ],
+      "expected_output": 112
+    },
+    {
+      "inputs": [
+        4,
+        95
+      ],
+      "expected_output": 194
+    },
+    {
+      "inputs": [
+        36,
+        32
+      ],
+      "expected_output": 100
+    },
+    {
+      "inputs": [
+        29,
+        18
+      ],
+      "expected_output": 65
+    },
+    {
+      "inputs": [
+        95,
+        14
+      ],
+      "expected_output": 123
+    },
+    {
+      "inputs": [
+        87,
+        95
+      ],
+      "expected_output": 277
+    },
+    {
+      "inputs": [
+        70,
+        12
+      ],
+      "expected_output": 94
+    },
+    {
+      "inputs": [
+        76,
+        55
+      ],
+      "expected_output": 186
+    },
+    {
+      "inputs": [
+        5,
+        4
+      ],
+      "expected_output": 13
+    },
+    {
+      "inputs": [
+        12,
+        28
+      ],
+      "expected_output": 68
+    }
+  ]
+}

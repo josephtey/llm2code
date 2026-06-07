@@ -1,0 +1,76 @@
+{
+  "program_name": "spam_classifier",
+  "num_examples": 10,
+  "examples": [
+    {
+      "inputs": [
+        78,
+        63
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        18,
+        66
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        1,
+        -94
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -31,
+        50
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        2,
+        -30
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        76,
+        147
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        -25,
+        -43
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -44,
+        43
+      ],
+      "expected_output": "NOT SPAM"
+    },
+    {
+      "inputs": [
+        102,
+        88
+      ],
+      "expected_output": "SPAM"
+    },
+    {
+      "inputs": [
+        -17,
+        81
+      ],
+      "expected_output": "NOT SPAM"
+    }
+  ]
+}
